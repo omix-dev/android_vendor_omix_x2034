@@ -6,8 +6,14 @@ include $(CLEAR_VARS)
 LOCAL_MODULE := x2034_vendor_lib_modules_symlink
 LOCAL_MODULE_CLASS := FAKE
 LOCAL_MODULE_TAGS := optional
+# The per-file Soong modules generated from proprietary-files.txt do not cover
+# every blob (symlinks, files in subdirectories such as bin/hw/mt6835, and the
+# files that were filtered out to avoid AOSP conflicts).  Copy the complete
+# stock blob tree over the staging directory so the rebuilt vendor partition
+# matches the stock vendor layout exactly.
 LOCAL_POST_INSTALL_CMD := \
-    mkdir -p $(TARGET_OUT_VENDOR)/lib && \
+    mkdir -p $(TARGET_OUT_VENDOR) && \
+    cp -a -f -T $(LOCAL_PATH)/proprietary/vendor $(TARGET_OUT_VENDOR) && \
     ln -sf /vendor_dlkm/lib/modules $(TARGET_OUT_VENDOR)/lib/modules && \
     ln -sf /mnt/vendor/mdota $(TARGET_OUT_VENDOR)/etc/mdota
 include $(BUILD_SYSTEM)/base_rules.mk
