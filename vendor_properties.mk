@@ -1,5 +1,20 @@
 # Vendors props imported from stock /vendor/build.prop
 PRODUCT_VENDOR_PROPERTIES += ro.vndk.version=33
+# HAL loader tags.  These live in stock /vendor/build.prop and must stay on the
+# vendor partition: init/first-stage and the HAL loaders read them before the
+# system partition's properties are available.
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.egl=meow
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.vulkan=mali
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.gralloc=common
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.hwcomposer=mtk_common
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.gatekeeper=trustonic
+# Dalvik values shipped by the stock vendor image.
+PRODUCT_VENDOR_PROPERTIES += dalvik.vm.heapgrowthlimit=256m
+PRODUCT_VENDOR_PROPERTIES += dalvik.vm.heapsize=512m
+PRODUCT_VENDOR_PROPERTIES += dalvik.vm.heapmaxfree=8m
+PRODUCT_VENDOR_PROPERTIES += dalvik.vm.heapminfree=512k
+PRODUCT_VENDOR_PROPERTIES += dalvik.vm.heaptargetutilization=0.75
+PRODUCT_VENDOR_PROPERTIES += dalvik.vm.mtk-stack-trace-file=/data/anr/mtk_traces.txt
 PRODUCT_VENDOR_PROPERTIES += persist.sys.dalvik.vm.lib.2=libart.so
 PRODUCT_VENDOR_PROPERTIES += ro.minui.pixel_format=BGRA_8888
 PRODUCT_VENDOR_PROPERTIES += ro.hwui.use_vulkan=
