@@ -30,7 +30,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_dumpsys_64 \
     x2034_vendor_bin_eara_io_service_64 \
     x2034_vendor_bin_factory_64 \
-    x2034_vendor_bin_fpsgo_64 \
     x2034_vendor_bin_fuelgauged_64 \
     x2034_vendor_bin_fuelgauged_nvram_64 \
     x2034_vendor_bin_gbe_64 \
@@ -2131,7 +2130,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/dmc_core.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dmc_core.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/eara-io-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/eara-io-service.rc \
-    $(LOCAL_PATH)/proprietary/vendor/etc/init/fpsgo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fpsgo.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/fuelgauged_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_init.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/fuelgauged_nvram_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_nvram_init.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/gbe.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gbe.rc \
@@ -2144,7 +2142,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/init.cccirpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccirpcd.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/init.connfem.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.connfem.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/init.fmradio_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fmradio_drv.rc \
-    $(LOCAL_PATH)/proprietary/vendor/etc/init/init.fpsgo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fpsgo.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/init.gps_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps_drv.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/init.gps_pwr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps_pwr.rc \
     $(LOCAL_PATH)/proprietary/vendor/etc/init/init.thermal_core.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermal_core.rc \
@@ -3270,7 +3267,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/fhctl.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/fhctl.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/flashlight.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/flashlight.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/fmradio_drv_mt6631_6635.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/fmradio_drv_mt6631_6635.ko \
-    $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/fpsgo.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/fpsgo.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/galaxycore-spi-gc7272.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/galaxycore-spi-gc7272.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/ged.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/ged.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/gps_drv_stp.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/gps_drv_stp.ko \
@@ -3351,7 +3347,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_cpu_power_throttling.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_cpu_power_throttling.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_disp_sec.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_disp_sec.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_dynamic_loading_throttling.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_dynamic_loading_throttling.ko \
-    $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_fpsgo.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_fpsgo.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_gpu_hal.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_gpu_hal.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_gpu_qos.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_gpu_qos.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/mtk_gpufreq_mt6835.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/mtk_gpufreq_mt6835.ko \

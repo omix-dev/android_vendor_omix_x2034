@@ -133,8 +133,6 @@ mtk_rpmsg_mbox.ko
 mtk-mbox.ko
 mtk_tinysys_ipi.ko
 mcupm.ko
-mtk_fpsgo.ko
-fpsgo.ko
 mtk_perf_ioctl.ko
 scp.ko
 hf_manager.ko

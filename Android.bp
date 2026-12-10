@@ -266,17 +266,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "x2034_vendor_bin_fpsgo_64",
-    owner: "omix",
-    strip: { none: true },
-    check_elf_files: false,
-    vendor: true,
-    compile_multilib: "64",
-    stem: "fpsgo",
-    target: { android: { srcs: ["proprietary/vendor/bin/fpsgo"] } },
-}
-
-cc_prebuilt_binary {
     name: "x2034_vendor_bin_fuelgauged_64",
     owner: "omix",
     strip: { none: true },

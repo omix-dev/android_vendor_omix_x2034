@@ -217,6 +217,7 @@ on post-fs
 
 on post-fs-data
     write /proc/bootprof "INIT:post-fs-data"
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_PFD_start
     wait_for_prop vendor.all.modules.ready 1
     write /proc/bootprof "modprobe: Load_Module_DONE"
 
@@ -228,7 +229,9 @@ on post-fs-data
     write /proc/sys/vm/page-cluster 0
     write /proc/sys/vm/swappiness 100
     write /sys/kernel/mm/swap/vma_ra_enabled false
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_PFD_preswap
     swapon_all /vendor/etc/fstab.enableswap
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_PFD_postswap
 
     # boot time fs tune
     write /sys/block/mmcblk0/queue/iostats 0
@@ -341,7 +344,9 @@ on post-fs-data
 # -----------------------
 # Add by MTK
     # Mount mdota
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_PFD_premcf
     mount ext4 /dev/block/by-name/mcf_ota${ro.boot.slot_suffix} /mnt/vendor/mdota ro wait noatime
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_PFD_postmcf
 
     # SCP log
     chmod 0660 /sys/class/misc/scp/scp_mobile_log
@@ -1208,7 +1213,6 @@ on property:persist.vendor.mediatek.fast_charging.support=*
 
 # FPSGO FBT Game
 on boot
-    insmod /vendor/lib/modules/fpsgo.ko
 
 # VSIM service (vendor OSI)
 service osi /system/bin/osi
@@ -1217,5 +1221,82 @@ service osi /system/bin/osi
     disabled
     oneshot
     #seclabel u:r:osi:s0
+
+# ---------------------------------------------------------------------------
+# X2034 bring-up debugging.
+#
+# The stock `adbd` service is `updatable`, so init defers it until all APEX
+# packages report ready.  During bring-up /data comes up read-only, apexd never
+# finishes and the stock adbd never runs, leaving no way to attach.  This service
+# uses the same binary/domain but is NOT `updatable`, so it starts as soon as we
+# flip the USB config to "adb".
+#
+# These definitions deliberately live in this *hardware* rc file: it is imported
+# directly by the system init.rc (`import /vendor/etc/init/hw/init.${ro.hardware}.rc`)
+# and is therefore guaranteed to be parsed, unlike extra /vendor/etc/init/*.rc.
+# ---------------------------------------------------------------------------
+service x2034_adbd /system/bin/adbd
+    class core
+    seclabel u:r:adbd:s0
+    user root
+    group root
+    disabled
+
+service x2034_diag /system/bin/sh /vendor/bin/x2034_diag.sh
+    class core
+    user root
+    group root
+    seclabel u:r:shell:s0
+    oneshot
+    disabled
+
+# Start the heartbeat as early as second-stage init so its pmsg output survives
+# even if the boot hangs later (before /data, APEX or the framework come up).
+on init
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_init
+    start x2034_diag
+
+on fs
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_fs
+
+on late-fs
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_latefs
+    setprop sys.usb.configfs 1
+    setprop sys.usb.controller "11201000.usb0"
+    setprop vendor.usb.controller "11201000.usb0"
+    setprop sys.usb.config adb
+    start x2034_diag
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_latefs_end
+
+# Bring the USB/adb gadget up right after the vendor `on post-fs` creates it,
+# rather than waiting for late-fs, to maximise the adb window before a hang.
+on post-fs
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_postfs
+    # Bring up the Trustonic TEE userspace stack NOW.  `mobicore` is class core
+    # and `tee-1-1` is class hal, so they normally start only at `on boot`; but
+    # `on boot` is never reached because post-fs-data blocks waiting for
+    # keystore2 -> keymint -> TEE.  persist is already mounted (mount_all --early
+    # on `fs`) and /dev/mobicore exists (mcDrvModule loaded at early-init), so
+    # start them here to break the circular dependency.
+    start mobicore
+    start tee-1-1
+    setprop sys.usb.configfs 1
+    setprop sys.usb.controller "11201000.usb0"
+    setprop vendor.usb.controller "11201000.usb0"
+    setprop sys.usb.config adb
+    start x2034_adbd
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_postfs_end
+
+on post-fs-data
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_postfsdata
+    write /metadata/x2034_rc_loaded.txt "X2034 post-fs-data ran\n"
+
+on boot
+    exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_boot
+    write /metadata/x2034_rc_loaded.txt "X2034 boot ran\n"
+    start x2034_adbd
+
+on property:sys.usb.config=adb
+    start x2034_adbd
 
 
