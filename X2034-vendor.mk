@@ -567,7 +567,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libdpframework_64 \
     x2034_vendor_lib64_libdynamiclog_64 \
     x2034_vendor_lib64_libeffecthal_base_64 \
-    x2034_vendor_lib64_libem_sensor_jni_64 \
     x2034_vendor_lib64_libfeature_3dnr_64 \
     x2034_vendor_lib64_libfeature_eis_64 \
     x2034_vendor_lib64_libfeature_face_64 \
@@ -779,7 +778,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libpqtuning_64 \
     x2034_vendor_lib64_libpqxmlparser_64 \
     x2034_vendor_lib64_libpriac4bindingblob_64 \
-    x2034_vendor_lib64_libprizeem_sensor_jni_64 \
     x2034_vendor_lib64_libratconfig_64 \
     x2034_vendor_lib64_librcs_interface_64 \
     x2034_vendor_lib64_librcs_volte_core_64 \
@@ -3085,9 +3083,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/widevine_driver.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/widevine_driver.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/wlan_drv_gen4m_6835.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/wlan_drv_gen4m_6835.ko \
     $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/wmt_chrdev_wifi.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/wmt_chrdev_wifi.ko \
-    $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/wmt_drv.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/wmt_drv.ko \
-    $(LOCAL_PATH)/proprietary/vendor/lib64/libem_sensor_jni.so:$(TARGET_COPY_OUT_VENDOR)/app/SensorHub/lib/arm64/libem_sensor_jni.so \
-    $(LOCAL_PATH)/proprietary/vendor/lib64/libprizeem_sensor_jni.so:$(TARGET_COPY_OUT_VENDOR)/app/HorCali/lib/arm64/libprizeem_sensor_jni.so
+    $(LOCAL_PATH)/proprietary/vendor_dlkm/lib/modules/wmt_drv.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/wmt_drv.ko
 
 $(call inherit-product, vendor/omix/X2034/vendor_properties.mk)
 
@@ -3102,24 +3098,3 @@ PRODUCT_PACKAGES += \
     x2034_vendor_symlink_gatekeeper_default_32 \
     x2034_vendor_symlink_gatekeeper_default_64 \
     x2034_vendor_symlink_sensors_mt6835_64
-
-
-# Prebuilt APK modules
-PRODUCT_PACKAGES += \
-    x2034_apk_app_GoogleTetheringResOverlay_GoogleTetheringResOverlay_apk \
-    x2034_apk_app_HorCali_HorCali_apk \
-    x2034_apk_app_InProcessTetheringResOverlay_InProcessTetheringResOverlay_apk \
-    x2034_apk_app_NetworkStackGoogleGoResOverlay_NetworkStackGoogleGoResOverlay_apk \
-    x2034_apk_app_NetworkStackGoogleResOverlay_NetworkStackGoogleResOverlay_apk \
-    x2034_apk_app_NetworkStackInProcessResOverlay_NetworkStackInProcessResOverlay_apk \
-    x2034_apk_app_NetworkStackResOverlay_NetworkStackResOverlay_apk \
-    x2034_apk_app_SensorHub_SensorHub_apk \
-    x2034_apk_app_TetheringResOverlay_TetheringResOverlay_apk \
-    x2034_apk_overlay_CellbroadcastGoogleUIResOverlay_CellbroadcastGoogleUIResOverlay_apk \
-    x2034_apk_overlay_FrameworkResOverlay_FrameworkResOverlay_apk \
-    x2034_apk_overlay_FrameworkResOverlayExt_FrameworkResOverlayExt_apk \
-    x2034_apk_overlay_MtkSettingsResOverlay_MtkSettingsResOverlay_apk \
-    x2034_apk_overlay_SettingsProviderResOverlay_SettingsProviderResOverlay_apk \
-    x2034_apk_overlay_WifiResMainlineOverlay_WifiResMainlineOverlay_apk \
-    x2034_apk_overlay_WifiResOverlay_WifiResOverlay_apk \
-    x2034_apk_priv_app_GpuGameDriver_mt6835_GpuGameDriver_mt6835_apk

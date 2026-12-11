@@ -12507,17 +12507,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "x2034_vendor_lib64_libem_sensor_jni_64",
-    owner: "omix",
-    strip: { none: true },
-    check_elf_files: false,
-    vendor: true,
-    compile_multilib: "64",
-    stem: "libem_sensor_jni",
-    target: { android: { srcs: ["proprietary/vendor/lib64/libem_sensor_jni.so"] } },
-}
-
-cc_prebuilt_library_shared {
     name: "x2034_vendor_lib64_libfeature_face_64",
     owner: "omix",
     strip: { none: true },
@@ -14836,17 +14825,6 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     stem: "libpriac4bindingblob",
     target: { android: { srcs: ["proprietary/vendor/lib64/libpriac4bindingblob.so"] } },
-}
-
-cc_prebuilt_library_shared {
-    name: "x2034_vendor_lib64_libprizeem_sensor_jni_64",
-    owner: "omix",
-    strip: { none: true },
-    check_elf_files: false,
-    vendor: true,
-    compile_multilib: "64",
-    stem: "libprizeem_sensor_jni",
-    target: { android: { srcs: ["proprietary/vendor/lib64/libprizeem_sensor_jni.so"] } },
 }
 
 cc_prebuilt_library_shared {

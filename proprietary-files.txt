@@ -2,15 +2,6 @@
 # Generated automatically. Paths are relative to the source tree.
 odm_dlkm/etc/fs_config_dirs
 odm_dlkm/etc/fs_config_files
-vendor/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk
-vendor/app/HorCali/HorCali.apk
-vendor/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk
-vendor/app/NetworkStackGoogleGoResOverlay/NetworkStackGoogleGoResOverlay.apk
-vendor/app/NetworkStackGoogleResOverlay/NetworkStackGoogleResOverlay.apk
-vendor/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk
-vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk
-vendor/app/SensorHub/SensorHub.apk
-vendor/app/TetheringResOverlay/TetheringResOverlay.apk
 vendor/app/mcRegistry/020f0000000000000000000000000000.drbin
 vendor/app/mcRegistry/020f0000000000000000000000000000.tlbin
 vendor/app/mcRegistry/031c0000000000000000000000000000.drbin
@@ -2870,7 +2861,6 @@ vendor/lib64/libdynamiclog.so
 vendor/lib64/libeffecthal.base.so
 vendor/lib64/libeffects.so
 vendor/lib64/libeffectsconfig.so
-vendor/lib64/libem_sensor_jni.so
 vendor/lib64/libfeature.face.so
 vendor/lib64/libfeature.stereo.provider.so
 vendor/lib64/libfeature.vsdof.hal.so
@@ -3094,7 +3084,6 @@ vendor/lib64/libpqsharememory.so
 vendor/lib64/libpqtuning.so
 vendor/lib64/libpqxmlparser.so
 vendor/lib64/libpriac4bindingblob.so
-vendor/lib64/libprizeem_sensor_jni.so
 vendor/lib64/libprotobuf-cpp-full-3.9.1.so
 vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
 vendor/lib64/libratconfig.so
@@ -3291,14 +3280,6 @@ vendor/odm/etc/vintf/manifest_dsds.xml
 vendor/odm/etc/vintf/manifest_qsqs.xml
 vendor/odm/etc/vintf/manifest_ss.xml
 vendor/odm/etc/vintf/manifest_tsts.xml
-vendor/overlay/CellbroadcastGoogleUIResOverlay/CellbroadcastGoogleUIResOverlay.apk
-vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
-vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk
-vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk
-vendor/overlay/SettingsProviderResOverlay/SettingsProviderResOverlay.apk
-vendor/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk
-vendor/overlay/WifiResOverlay/WifiResOverlay.apk
-vendor/priv-app/GpuGameDriver.mt6835/GpuGameDriver.mt6835.apk
 vendor/res/images/lcd_test_00.png
 vendor/res/images/lcd_test_01.png
 vendor/res/images/lcd_test_02.png
@@ -3493,8 +3474,6 @@ vendor_dlkm/lib/modules/widevine_driver.ko
 vendor_dlkm/lib/modules/wlan_drv_gen4m_6835.ko
 vendor_dlkm/lib/modules/wmt_chrdev_wifi.ko
 vendor_dlkm/lib/modules/wmt_drv.ko
-vendor/app/HorCali/lib/arm64/libprizeem_sensor_jni.so;SYMLINK=/vendor/lib64/libprizeem_sensor_jni.so
-vendor/app/SensorHub/lib/arm64/libem_sensor_jni.so;SYMLINK=/vendor/lib64/libem_sensor_jni.so
 vendor/bin/[;SYMLINK=toybox_vendor
 vendor/bin/acpi;SYMLINK=toybox_vendor
 vendor/bin/base64;SYMLINK=toybox_vendor
