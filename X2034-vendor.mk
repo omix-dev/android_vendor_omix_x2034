@@ -1,4 +1,6 @@
-# Automatically generated for OMIX X2034 (MT6835)
+# Automatically generated for OMIX X2034 (MT6835).
+# Do not hand-edit: regenerate from the stock blob tree with
+# device/omix/X2034/extract-files.sh.
 PRODUCT_SOONG_NAMESPACES += vendor/omix/X2034
 
 PRODUCT_PACKAGES += \
@@ -11,9 +13,7 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_ated_64 \
     x2034_vendor_bin_audiocmdservice_atci_64 \
     x2034_vendor_bin_autobt_64 \
-    x2034_vendor_bin_awk_64 \
     x2034_vendor_bin_bip_ap_64 \
-    x2034_vendor_bin_boringssl_self_test64_64 \
     x2034_vendor_bin_bt_dump_64 \
     x2034_vendor_bin_ccci_mdinit_64 \
     x2034_vendor_bin_ccci_rpcd_64 \
@@ -21,13 +21,11 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_conninfra_loader_64 \
     x2034_vendor_bin_dconfig_64 \
     x2034_vendor_bin_dexecutor_64 \
-    x2034_vendor_bin_dmabuf_dump_64 \
     x2034_vendor_bin_dmc_core_64 \
     x2034_vendor_bin_doeapp_memtester_64 \
     x2034_vendor_bin_doeapp_sat_64 \
     x2034_vendor_bin_dtc_vendor_64 \
     x2034_vendor_bin_dumpfaultd_64 \
-    x2034_vendor_bin_dumpsys_64 \
     x2034_vendor_bin_eara_io_service_64 \
     x2034_vendor_bin_factory_64 \
     x2034_vendor_bin_fuelgauged_64 \
@@ -35,30 +33,20 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_gbe_64 \
     x2034_vendor_bin_gps_dump_64 \
     x2034_vendor_bin_hostapd_cli_64 \
-    x2034_vendor_bin_hs20_osu_client_64 \
     x2034_vendor_bin_hw_android_hardware_64 \
     x2034_vendor_bin_hw_android_hardware_64_x \
     x2034_vendor_bin_hw_android_hardware_audio_service_64 \
-    x2034_vendor_bin_hw_android_hardware_biometrics_fingerprint_2_64 \
     x2034_vendor_bin_hw_android_hardware_bluetooth_1_64 \
-    x2034_vendor_bin_hw_android_hardware_boot_1_64 \
-    x2034_vendor_bin_hw_android_hardware_drm_service_64 \
     x2034_vendor_bin_hw_android_hardware_drm_service_64_x \
-    x2034_vendor_bin_hw_android_hardware_gatekeeper_1_64 \
     x2034_vendor_bin_hw_android_hardware_gnss_service_64 \
     x2034_vendor_bin_hw_android_hardware_graphics_allocator_4_0_service_mediatek_64 \
-    x2034_vendor_bin_hw_android_hardware_graphics_composer_2_64 \
-    x2034_vendor_bin_hw_android_hardware_graphics_composer_2_64_x \
-    x2034_vendor_bin_hw_android_hardware_graphics_composer_2_64_x_x \
     x2034_vendor_bin_hw_android_hardware_graphics_composer_3_64 \
-    x2034_vendor_bin_hw_android_hardware_health_service_64 \
     x2034_vendor_bin_hw_android_hardware_lights_service_64 \
     x2034_vendor_bin_hw_android_hardware_media_c2_1_64 \
     x2034_vendor_bin_hw_android_hardware_memtrack_service_64 \
     x2034_vendor_bin_hw_android_hardware_nfc_1_64 \
     x2034_vendor_bin_hw_android_hardware_secure_element_1_64 \
     x2034_vendor_bin_hw_android_hardware_security_keymint_2_0_service_64 \
-    x2034_vendor_bin_hw_android_hardware_sensors_service_64 \
     x2034_vendor_bin_hw_android_hardware_thermal_2_0_service_64 \
     x2034_vendor_bin_hw_android_hardware_usb_aidl_service_mediatekv1_64 \
     x2034_vendor_bin_hw_android_hardware_usb_gadget_service_mediatekv1_64 \
@@ -82,13 +70,11 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_hw_vendor_mediatek_hardware_nwk_opt_1_64 \
     x2034_vendor_bin_hw_vendor_trustonic_tee_1_64 \
     x2034_vendor_bin_hw_vtservice_hidl_64 \
-    x2034_vendor_bin_hw_wpa_supplicant_64 \
     x2034_vendor_bin_init_insmod \
     x2034_vendor_bin_ipsec_mon_64 \
     x2034_vendor_bin_jpegtool_64 \
     x2034_vendor_bin_lbs_hidl_service_64 \
     x2034_vendor_bin_loghidlvendorservice_64 \
-    x2034_vendor_bin_logwrapper_64 \
     x2034_vendor_bin_mcDriverDaemon_64 \
     x2034_vendor_bin_md_monitor_64 \
     x2034_vendor_bin_md_monitor_ctrl_64 \
@@ -108,18 +94,13 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_rcs_volte_stack64_64 \
     x2034_vendor_bin_rt5512_calibration_64 \
     x2034_vendor_bin_rttv_v2_64 \
-    x2034_vendor_bin_sh_64 \
     x2034_vendor_bin_smartpa_nvtest_64 \
     x2034_vendor_bin_st_factorytests_vendor_64 \
     x2034_vendor_bin_stp_dump3_64 \
     x2034_vendor_bin_thermal_core_64 \
     x2034_vendor_bin_thermal_intf_64 \
-    x2034_vendor_bin_toolbox_64 \
     x2034_vendor_bin_touch_boost_64 \
-    x2034_vendor_bin_toybox_vendor_64 \
     x2034_vendor_bin_uart_launcher_64 \
-    x2034_vendor_bin_vndservice_64 \
-    x2034_vendor_bin_vndservicemanager_64 \
     x2034_vendor_bin_volte_clientapi_ua_64 \
     x2034_vendor_bin_volte_rcs_ua64_64 \
     x2034_vendor_bin_wifi_dump_64 \
@@ -128,108 +109,11 @@ PRODUCT_PACKAGES += \
     x2034_vendor_bin_wlan_assistant_64 \
     x2034_vendor_bin_wmt_launcher_64 \
     x2034_vendor_bin_wmt_loader_64 \
-    x2034_vendor_bin_wpa_cli_64 \
     x2034_vendor_lib64_APUWareApusysAidlServer_64 \
     x2034_vendor_lib64_APUWareUtilsServer_64 \
-    x2034_vendor_lib64_android_frameworks_sensorservice_1_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_6_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_1_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_1_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_5_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_6_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_6_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_0_enums_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_1_enums_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_1_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_6_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_6_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_7_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_7_0_util_64 \
-    x2034_vendor_lib64_android_hardware_biometrics_fingerprint_2_1_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_1_0_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_1_1_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_audio_2_0_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_audio_2_1_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_audio_impl_64 \
-    x2034_vendor_lib64_android_hardware_boot_1_0_64 \
-    x2034_vendor_lib64_android_hardware_boot_1_1_64 \
-    x2034_vendor_lib64_android_hardware_boot_1_2_64 \
-    x2034_vendor_lib64_android_hardware_camera_common_1_0_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_1_0_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_2_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_3_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_4_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_5_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_6_64 \
-    x2034_vendor_lib64_android_hardware_camera_provider_2_4_64 \
-    x2034_vendor_lib64_android_hardware_camera_provider_2_5_64 \
-    x2034_vendor_lib64_android_hardware_camera_provider_2_6_64 \
-    x2034_vendor_lib64_android_hardware_gatekeeper_1_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_1_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_1_1_64 \
-    x2034_vendor_lib64_android_hardware_gnss_2_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_2_1_64 \
-    x2034_vendor_lib64_android_hardware_gnss_measurement_corrections_1_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_measurement_corrections_1_1_64 \
-    x2034_vendor_lib64_android_hardware_gnss_visibility_control_1_0_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_1_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_1_resources_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_2_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_2_resources_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_3_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_4_64 \
-    x2034_vendor_lib64_android_hardware_light_2_0_64 \
-    x2034_vendor_lib64_android_hardware_light_V1_ndk_64 \
-    x2034_vendor_lib64_android_hardware_media_c2_1_0_64 \
-    x2034_vendor_lib64_android_hardware_media_c2_1_1_64 \
-    x2034_vendor_lib64_android_hardware_media_c2_1_2_64 \
-    x2034_vendor_lib64_android_hardware_nfc_1_0_64 \
-    x2034_vendor_lib64_android_hardware_nfc_1_1_64 \
-    x2034_vendor_lib64_android_hardware_nfc_1_2_64 \
-    x2034_vendor_lib64_android_hardware_power_1_0_64 \
-    x2034_vendor_lib64_android_hardware_power_1_1_64 \
-    x2034_vendor_lib64_android_hardware_power_1_2_64 \
     x2034_vendor_lib64_android_hardware_power_service_mediatek_64 \
-    x2034_vendor_lib64_android_hardware_radio_1_0_64 \
-    x2034_vendor_lib64_android_hardware_radio_1_1_64 \
-    x2034_vendor_lib64_android_hardware_radio_1_2_64 \
-    x2034_vendor_lib64_android_hardware_secure_element_1_0_64 \
-    x2034_vendor_lib64_android_hardware_secure_element_1_1_64 \
-    x2034_vendor_lib64_android_hardware_secure_element_1_2_64 \
-    x2034_vendor_lib64_android_hardware_security_keymint_V1_ndk_64 \
-    x2034_vendor_lib64_android_hardware_sensors_1_0_64 \
-    x2034_vendor_lib64_android_hardware_sensors_2_0_64 \
-    x2034_vendor_lib64_android_hardware_sensors_2_0_ScopedWakelock_64 \
-    x2034_vendor_lib64_android_hardware_sensors_2_1_64 \
-    x2034_vendor_lib64_android_hardware_soundtrigger_2_1_64 \
-    x2034_vendor_lib64_android_hardware_soundtrigger_2_2_64 \
-    x2034_vendor_lib64_android_hardware_soundtrigger_2_3_64 \
-    x2034_vendor_lib64_android_hardware_tetheroffload_config_1_0_64 \
-    x2034_vendor_lib64_android_hardware_tetheroffload_control_1_0_64 \
-    x2034_vendor_lib64_android_hardware_tetheroffload_control_1_1_64 \
-    x2034_vendor_lib64_android_hardware_thermal_1_0_64 \
-    x2034_vendor_lib64_android_hardware_thermal_2_0_64 \
-    x2034_vendor_lib64_android_hardware_usb_gadget_1_0_64 \
-    x2034_vendor_lib64_android_hardware_usb_gadget_1_1_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_0_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_1_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_2_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_3_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_4_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_5_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_6_64 \
-    x2034_vendor_lib64_android_hidl_allocator_1_0_64 \
-    x2034_vendor_lib64_android_media_audio_common_types_V1_cpp_64 \
-    x2034_vendor_lib64_android_system_keystore2_V1_ndk_64 \
-    x2034_vendor_lib64_android_system_wifi_keystore_1_0_64 \
     x2034_vendor_lib64_arm_graphics_V3_ndk_64 \
     x2034_vendor_lib64_arm_mali_platform_V1_ndk_64 \
-    x2034_vendor_lib64_audioclient_types_aidl_cpp_64 \
     x2034_vendor_lib64_bf2257csmacro_mipi_raw_IdxMgr_64 \
     x2034_vendor_lib64_bf2257csmacro_mipi_raw_tuning_64 \
     x2034_vendor_lib64_egl_libGLES_mali_64 \
@@ -238,7 +122,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_egl_libMEOW_gift_64 \
     x2034_vendor_lib64_egl_libMEOW_qt_64 \
     x2034_vendor_lib64_egl_libMEOW_trace_64 \
-    x2034_vendor_lib64_framework_permission_aidl_cpp_64 \
     x2034_vendor_lib64_gc05a3_mipi_raw_IdxMgr_64 \
     x2034_vendor_lib64_gc05a3_mipi_raw_tuning_64 \
     x2034_vendor_lib64_gc08a3sub_mipi_raw_IdxMgr_64 \
@@ -246,42 +129,24 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_hw_android_hardware_audio_6_0_impl_mediatek_64 \
     x2034_vendor_lib64_hw_android_hardware_audio_7_0_impl_mediatek_64 \
     x2034_vendor_lib64_hw_android_hardware_audio_7_1_impl_mediatek_64 \
-    x2034_vendor_lib64_hw_android_hardware_audio_effect_6_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_audio_effect_7_0_impl_64 \
     x2034_vendor_lib64_hw_android_hardware_bluetooth_1_1_impl_mediatek_64 \
-    x2034_vendor_lib64_hw_android_hardware_bluetooth_audio_2_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_bluetooth_audio_2_1_impl_64 \
     x2034_vendor_lib64_hw_android_hardware_boot_1_0_impl_1_2_mtkimpl_64 \
     x2034_vendor_lib64_hw_android_hardware_camera_provider_2_6_impl_mediatek_64 \
-    x2034_vendor_lib64_hw_android_hardware_gatekeeper_1_0_impl_64 \
     x2034_vendor_lib64_hw_android_hardware_gnss_2_1_impl_mediatek_64 \
     x2034_vendor_lib64_hw_android_hardware_gnss_impl_mediatek_64 \
     x2034_vendor_lib64_hw_android_hardware_graphics_allocator_4_0_impl_mediatek_64 \
     x2034_vendor_lib64_hw_android_hardware_graphics_mapper_4_0_impl_mediatek_64 \
-    x2034_vendor_lib64_hw_android_hardware_renderscript_1_0_impl_64 \
     x2034_vendor_lib64_hw_android_hardware_sensors_2_X_subhal_mediatek_64 \
-    x2034_vendor_lib64_hw_android_hardware_soundtrigger_2_3_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_thermal_1_0_impl_64 \
     x2034_vendor_lib64_hw_android_hardware_thermal_2_0_impl_64 \
-    x2034_vendor_lib64_hw_audio_bluetooth_default_64 \
-    x2034_vendor_lib64_hw_audio_policy_stub_64 \
-    x2034_vendor_lib64_hw_audio_primary_default_64 \
     x2034_vendor_lib64_hw_audio_primary_mediatek_64 \
-    x2034_vendor_lib64_hw_audio_r_submix_default_64 \
     x2034_vendor_lib64_hw_audio_r_submix_mediatek_64 \
-    x2034_vendor_lib64_hw_audio_usb_default_64 \
-    x2034_vendor_lib64_hw_fingerprint_default_64 \
     x2034_vendor_lib64_hw_gps_default_64 \
     x2034_vendor_lib64_hw_gralloc_common_64 \
-    x2034_vendor_lib64_hw_gralloc_default_64 \
     x2034_vendor_lib64_hw_hwcomposer_mtk_common_64 \
     x2034_vendor_lib64_hw_libMcGatekeeper_64 \
     x2034_vendor_lib64_hw_libSoftGatekeeper_64 \
-    x2034_vendor_lib64_hw_local_time_default_64 \
     x2034_vendor_lib64_hw_mtkflp_default_64 \
     x2034_vendor_lib64_hw_mtkgeofence_default_64 \
-    x2034_vendor_lib64_hw_power_default_64 \
-    x2034_vendor_lib64_hw_sensors_dynamic_sensor_hal_64 \
     x2034_vendor_lib64_hw_sensors_mediatek_V2_0_64 \
     x2034_vendor_lib64_hw_sound_trigger_primary_default_64 \
     x2034_vendor_lib64_hw_thermal_hal_64 \
@@ -298,7 +163,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_hw_vendor_mediatek_hardware_nvram_1_1_impl_64 \
     x2034_vendor_lib64_hw_vendor_mediatek_hardware_pq_aidl_impl_64 \
     x2034_vendor_lib64_hw_vendor_mediatek_hardware_videotelephony_1_0_impl_64 \
-    x2034_vendor_lib64_hw_vibrator_default_64 \
     x2034_vendor_lib64_hw_vulkan_mali_64 \
     x2034_vendor_lib64_imx752_mipi_raw_IdxMgr_64 \
     x2034_vendor_lib64_imx752_mipi_raw_tuning_64 \
@@ -566,7 +430,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libaidepth_tuning_64 \
     x2034_vendor_lib64_libaiselector_64 \
     x2034_vendor_lib64_libalacdec_mtk_64 \
-    x2034_vendor_lib64_libalsautils_64 \
     x2034_vendor_lib64_libapmonitor_vendor_64 \
     x2034_vendor_lib64_libapu_mdw_64 \
     x2034_vendor_lib64_libapu_mdw_batch_64 \
@@ -580,7 +443,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libasn1c_mapi_64 \
     x2034_vendor_lib64_libasn1c_mdmi_64 \
     x2034_vendor_lib64_libaudio_param_parser_vnd_64 \
-    x2034_vendor_lib64_libaudioclient_aidl_conversion_64 \
     x2034_vendor_lib64_libaudiocompensationfilter_vendor_64 \
     x2034_vendor_lib64_libaudiocompensationfilterc_64 \
     x2034_vendor_lib64_libaudiocomponentengine_vendor_64 \
@@ -588,18 +450,13 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libaudiocustparam_vendor_64 \
     x2034_vendor_lib64_libaudiodcrflt_vendor_64 \
     x2034_vendor_lib64_libaudiofmtconv_64 \
-    x2034_vendor_lib64_libaudiofoundation_64 \
     x2034_vendor_lib64_libaudioloudc_64 \
     x2034_vendor_lib64_libaudioprimarydevicehalifclient_64 \
     x2034_vendor_lib64_libaudiosmartpamtk_64 \
     x2034_vendor_lib64_libaudiotoolkit_vendor_64 \
     x2034_vendor_lib64_libaurisysdemo_64 \
-    x2034_vendor_lib64_libavservices_minijail_64 \
     x2034_vendor_lib64_libbessound_hd_mtk_vendor_64 \
-    x2034_vendor_lib64_libbinderdebug_64 \
     x2034_vendor_lib64_libblisrc32_vendor_64 \
-    x2034_vendor_lib64_libbluetooth_audio_session_64 \
-    x2034_vendor_lib64_libbluetooth_audio_session_aidl_64 \
     x2034_vendor_lib64_libbluetooth_audio_session_aidl_mediatek_64 \
     x2034_vendor_lib64_libbluetooth_audio_session_mediatek_64 \
     x2034_vendor_lib64_libbluetooth_hw_test_64 \
@@ -678,25 +535,18 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libcares_naptr_64 \
     x2034_vendor_lib64_libcarrierconfig_64 \
     x2034_vendor_lib64_libccci_util_64 \
-    x2034_vendor_lib64_libchrome_64 \
     x2034_vendor_lib64_libcmdl_64 \
     x2034_vendor_lib64_libcmdl_ndk_mtk_vndk_64 \
-    x2034_vendor_lib64_libcodec2_hidl_1_0_64 \
-    x2034_vendor_lib64_libcodec2_hidl_1_1_64 \
-    x2034_vendor_lib64_libcodec2_hidl_1_2_64 \
-    x2034_vendor_lib64_libcodec2_hidl_plugin_64 \
     x2034_vendor_lib64_libcodec2_mtk_c2store_64 \
     x2034_vendor_lib64_libcodec2_mtk_vdec_64 \
     x2034_vendor_lib64_libcodec2_mtk_venc_64 \
     x2034_vendor_lib64_libcodec2_soft_ac4dec_64 \
-    x2034_vendor_lib64_libcodec2_soft_common_64 \
     x2034_vendor_lib64_libcodec2_soft_ddpdec_64 \
     x2034_vendor_lib64_libcodec2_soft_mtk_alacdec_64 \
     x2034_vendor_lib64_libcodec2_soft_mtk_imaadpcmdec_64 \
     x2034_vendor_lib64_libcodec2_soft_mtk_mp3dec_64 \
     x2034_vendor_lib64_libcodec2_soft_mtk_msadpcmdec_64 \
     x2034_vendor_lib64_libcodec2_store_dolby_64 \
-    x2034_vendor_lib64_libcodec2_vndk_64 \
     x2034_vendor_lib64_libcodec2_vpp_AIMEMC_plugin_64 \
     x2034_vendor_lib64_libcodec2_vpp_AISR_plugin_64 \
     x2034_vendor_lib64_libcodec2_vpp_mi_plugin_64 \
@@ -715,11 +565,8 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libdlbpreg_64 \
     x2034_vendor_lib64_libdmshal_64 \
     x2034_vendor_lib64_libdpframework_64 \
-    x2034_vendor_lib64_libdrm_64 \
     x2034_vendor_lib64_libdynamiclog_64 \
     x2034_vendor_lib64_libeffecthal_base_64 \
-    x2034_vendor_lib64_libeffects_64 \
-    x2034_vendor_lib64_libeffectsconfig_64 \
     x2034_vendor_lib64_libem_sensor_jni_64 \
     x2034_vendor_lib64_libfeature_3dnr_64 \
     x2034_vendor_lib64_libfeature_eis_64 \
@@ -733,7 +580,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libfft_vendor_64 \
     x2034_vendor_lib64_libfgauge_gm30_64 \
     x2034_vendor_lib64_libfile_op_64 \
-    x2034_vendor_lib64_libflatbuffers_cpp_64 \
     x2034_vendor_lib64_libforkexecwrap_64 \
     x2034_vendor_lib64_libformatter_64 \
     x2034_vendor_lib64_libged_64 \
@@ -752,11 +598,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libhevce_sb_ca7_android_64 \
     x2034_vendor_lib64_libhfmanager_64 \
     x2034_vendor_lib64_libhfmanagerwrapper_64 \
-    x2034_vendor_lib64_libhidltransport_64 \
-    x2034_vendor_lib64_libhidparser_64 \
-    x2034_vendor_lib64_libhwbinder_64 \
-    x2034_vendor_lib64_libhwc2on1adapter_64 \
-    x2034_vendor_lib64_libhwc2onfbadapter_64 \
     x2034_vendor_lib64_libhwm_64 \
     x2034_vendor_lib64_libicd_decoder_64 \
     x2034_vendor_lib64_libifcutils_mtk_64 \
@@ -771,15 +612,11 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libispcameraca_64 \
     x2034_vendor_lib64_libjpeg_alpha_oal_vendor_64 \
     x2034_vendor_lib64_libjpeg_alpha_vendor_64 \
-    x2034_vendor_lib64_libkeystore_engine_wifi_hidl_64 \
-    x2034_vendor_lib64_libkeystore_wifi_hidl_64 \
     x2034_vendor_lib64_libkmsetkey_64 \
     x2034_vendor_lib64_libksensor_64 \
     x2034_vendor_lib64_libladder_64 \
     x2034_vendor_lib64_liblibarm_mali_config_sysprops_64 \
     x2034_vendor_lib64_liblpcnr_64 \
-    x2034_vendor_lib64_libmediautils_vendor_64 \
-    x2034_vendor_lib64_libmemunreachable_64 \
     x2034_vendor_lib64_libminiui_64 \
     x2034_vendor_lib64_libmipc_64 \
     x2034_vendor_lib64_libmmagent_64 \
@@ -910,7 +747,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libmvpu_runtime_pub_64 \
     x2034_vendor_lib64_libmvpuop_mtk_cv_64 \
     x2034_vendor_lib64_libmvpuop_mtk_nn_64 \
-    x2034_vendor_lib64_libnbaio_mono_64 \
     x2034_vendor_lib64_libneuralnetworks_sl_driver_mtk_prebuilt_64 \
     x2034_vendor_lib64_libneuroeara_64 \
     x2034_vendor_lib64_libneuron_adapter_mgvi_64 \
@@ -928,7 +764,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libnwk_opt_halwrap_vendor_64 \
     x2034_vendor_lib64_libnxp_extamp_intf_64 \
     x2034_vendor_lib64_liboemcrypto_64 \
-    x2034_vendor_lib64_libpcap_64 \
     x2034_vendor_lib64_libperfctl_vendor_64 \
     x2034_vendor_lib64_libpixelflinger_64 \
     x2034_vendor_lib64_libpkm_64 \
@@ -945,39 +780,26 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libpqxmlparser_64 \
     x2034_vendor_lib64_libpriac4bindingblob_64 \
     x2034_vendor_lib64_libprizeem_sensor_jni_64 \
-    x2034_vendor_lib64_libprotobuf_cpp_full_3_9_1_64 \
-    x2034_vendor_lib64_libprotobuf_cpp_lite_3_9_1_64 \
     x2034_vendor_lib64_libratconfig_64 \
     x2034_vendor_lib64_librcs_interface_64 \
     x2034_vendor_lib64_librcs_volte_core_64 \
-    x2034_vendor_lib64_libreference_ril_64 \
     x2034_vendor_lib64_libremosaic_wrapper_64 \
     x2034_vendor_lib64_libremosaiclib_64 \
     x2034_vendor_lib64_librgbwlightsensor_64 \
-    x2034_vendor_lib64_libril_64 \
     x2034_vendor_lib64_librilfusion_64 \
-    x2034_vendor_lib64_librilutils_64 \
     x2034_vendor_lib64_librpc_64 \
     x2034_vendor_lib64_librt_extamp_intf_64 \
-    x2034_vendor_lib64_libruy_64 \
     x2034_vendor_lib64_libscltm_64 \
-    x2034_vendor_lib64_libsensorndkbridge_64 \
-    x2034_vendor_lib64_libsfplugin_ccodec_utils_64 \
-    x2034_vendor_lib64_libshmemcompat_64 \
-    x2034_vendor_lib64_libshmemutil_64 \
     x2034_vendor_lib64_libsimlock_64 \
     x2034_vendor_lib64_libsimmelock_64 \
     x2034_vendor_lib64_libspeech_enh_lib_64 \
     x2034_vendor_lib64_libspeechparser_vendor_64 \
-    x2034_vendor_lib64_libstagefright_bufferpool_2_0_1_64 \
     x2034_vendor_lib64_libstereoinfoaccessor_vsdof_64 \
     x2034_vendor_lib64_libstorage_otp_64 \
     x2034_vendor_lib64_libsysenv_64 \
     x2034_vendor_lib64_libtensorflowlite_64 \
-    x2034_vendor_lib64_libtextclassifier_hash_64 \
     x2034_vendor_lib64_libtflite_mtk_64 \
     x2034_vendor_lib64_libthha_64 \
-    x2034_vendor_lib64_libtinycompress_64 \
     x2034_vendor_lib64_libtranslator_mapi_v3_0_64 \
     x2034_vendor_lib64_libtranslator_mdmi_v2_8_2_64 \
     x2034_vendor_lib64_libtranslator_utils_64 \
@@ -1005,17 +827,12 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_libvpu5_64 \
     x2034_vendor_lib64_libvpu_64 \
     x2034_vendor_lib64_libwapi_64 \
-    x2034_vendor_lib64_libwifi_hal_64 \
     x2034_vendor_lib64_libwifical_64 \
     x2034_vendor_lib64_libwifinvram_64 \
     x2034_vendor_lib64_libwifinvramdata_64 \
     x2034_vendor_lib64_libwifitest_64 \
-    x2034_vendor_lib64_libwpa_client_64 \
     x2034_vendor_lib64_libwpfa_64 \
     x2034_vendor_lib64_libwvaidl_64 \
-    x2034_vendor_lib64_mediacas_libclearkeycasplugin_64 \
-    x2034_vendor_lib64_mediadrm_libdrmclearkeyplugin_64 \
-    x2034_vendor_lib64_mediadrm_libmockdrmcryptoplugin_64 \
     x2034_vendor_lib64_mtk000_mipi_raw_IdxMgr_64 \
     x2034_vendor_lib64_mtk000_mipi_raw_tuning_64 \
     x2034_vendor_lib64_mtkcam_libmtkcam_streaminfo_plugin_p1stt_64 \
@@ -1025,21 +842,11 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_ov50c40_mipi_raw_tuning_64 \
     x2034_vendor_lib64_s5k3l8_mipi_raw_IdxMgr_64 \
     x2034_vendor_lib64_s5k3l8_mipi_raw_tuning_64 \
-    x2034_vendor_lib64_shared_file_region_aidl_cpp_64 \
-    x2034_vendor_lib64_soundfx_libaudiopreprocessing_64 \
     x2034_vendor_lib64_soundfx_libaudiopreprocessing_mtk_64 \
-    x2034_vendor_lib64_soundfx_libbundlewrapper_64 \
     x2034_vendor_lib64_soundfx_libdlbvol_64 \
-    x2034_vendor_lib64_soundfx_libdownmix_64 \
-    x2034_vendor_lib64_soundfx_libdynproc_64 \
-    x2034_vendor_lib64_soundfx_libeffectproxy_64 \
-    x2034_vendor_lib64_soundfx_libhapticgenerator_64 \
-    x2034_vendor_lib64_soundfx_libldnhncr_64 \
-    x2034_vendor_lib64_soundfx_libreverbwrapper_64 \
     x2034_vendor_lib64_soundfx_libspatializer_64 \
     x2034_vendor_lib64_soundfx_libswdap_64 \
     x2034_vendor_lib64_soundfx_libswgamedap_64 \
-    x2034_vendor_lib64_soundfx_libvisualizer_64 \
     x2034_vendor_lib64_vendor_dolby_dms_V1_ndk_64 \
     x2034_vendor_lib64_vendor_dolby_hardware_dms_2_0_64 \
     x2034_vendor_lib64_vendor_mediatek_hardware_aee_1_0_64 \
@@ -1134,58 +941,8 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib64_vendor_trustonic_tee_1_0_64 \
     x2034_vendor_lib64_vendor_trustonic_tee_1_1_64 \
     x2034_vendor_lib64_vendor_trustonic_tee_tui_1_0_64 \
-    x2034_vendor_lib_android_frameworks_sensorservice_1_0_32 \
-    x2034_vendor_lib_android_hardware_audio_6_0_32 \
-    x2034_vendor_lib_android_hardware_audio_7_0_32 \
-    x2034_vendor_lib_android_hardware_audio_7_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_7_1_32 \
-    x2034_vendor_lib_android_hardware_audio_7_1_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_5_0_32 \
-    x2034_vendor_lib_android_hardware_audio_common_6_0_32 \
-    x2034_vendor_lib_android_hardware_audio_common_6_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_0_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_0_enums_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_1_enums_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_1_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_util_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_6_0_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_6_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_7_0_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_7_0_util_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_1_0_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_1_1_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_audio_2_0_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_audio_2_1_32 \
-    x2034_vendor_lib_android_hardware_boot_1_0_32 \
-    x2034_vendor_lib_android_hardware_boot_1_1_32 \
-    x2034_vendor_lib_android_hardware_boot_1_2_32 \
-    x2034_vendor_lib_android_hardware_cas_1_0_32 \
-    x2034_vendor_lib_android_hardware_cas_1_1_32 \
-    x2034_vendor_lib_android_hardware_cas_1_2_32 \
-    x2034_vendor_lib_android_hardware_cas_native_1_0_32 \
-    x2034_vendor_lib_android_hardware_gatekeeper_1_0_32 \
-    x2034_vendor_lib_android_hardware_media_c2_1_0_32 \
-    x2034_vendor_lib_android_hardware_media_c2_1_1_32 \
-    x2034_vendor_lib_android_hardware_media_c2_1_2_32 \
-    x2034_vendor_lib_android_hardware_power_1_0_32 \
-    x2034_vendor_lib_android_hardware_radio_1_0_32 \
-    x2034_vendor_lib_android_hardware_radio_1_1_32 \
-    x2034_vendor_lib_android_hardware_sensors_1_0_32 \
-    x2034_vendor_lib_android_hardware_sensors_2_0_32 \
-    x2034_vendor_lib_android_hardware_sensors_2_0_ScopedWakelock_32 \
-    x2034_vendor_lib_android_hardware_sensors_2_1_32 \
-    x2034_vendor_lib_android_hardware_soundtrigger_2_1_32 \
-    x2034_vendor_lib_android_hardware_soundtrigger_2_2_32 \
-    x2034_vendor_lib_android_hardware_soundtrigger_2_3_32 \
-    x2034_vendor_lib_android_hardware_thermal_1_0_32 \
-    x2034_vendor_lib_android_hardware_thermal_2_0_32 \
-    x2034_vendor_lib_android_hidl_allocator_1_0_32 \
-    x2034_vendor_lib_android_media_audio_common_types_V1_cpp_32 \
-    x2034_vendor_lib_android_system_wifi_keystore_1_0_32 \
     x2034_vendor_lib_arm_graphics_V3_ndk_32 \
     x2034_vendor_lib_arm_mali_platform_V1_ndk_32 \
-    x2034_vendor_lib_audioclient_types_aidl_cpp_32 \
     x2034_vendor_lib_bf2257csmacro_mipi_raw_IdxMgr_32 \
     x2034_vendor_lib_bf2257csmacro_mipi_raw_tuning_32 \
     x2034_vendor_lib_egl_libGLES_mali_32 \
@@ -1194,7 +951,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_egl_libMEOW_gift_32 \
     x2034_vendor_lib_egl_libMEOW_qt_32 \
     x2034_vendor_lib_egl_libMEOW_trace_32 \
-    x2034_vendor_lib_framework_permission_aidl_cpp_32 \
     x2034_vendor_lib_gc05a3_mipi_raw_IdxMgr_32 \
     x2034_vendor_lib_gc05a3_mipi_raw_tuning_32 \
     x2034_vendor_lib_gc08a3sub_mipi_raw_IdxMgr_32 \
@@ -1202,38 +958,20 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_hw_android_hardware_audio_6_0_impl_mediatek_32 \
     x2034_vendor_lib_hw_android_hardware_audio_7_0_impl_mediatek_32 \
     x2034_vendor_lib_hw_android_hardware_audio_7_1_impl_mediatek_32 \
-    x2034_vendor_lib_hw_android_hardware_audio_effect_6_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_audio_effect_7_0_impl_32 \
     x2034_vendor_lib_hw_android_hardware_bluetooth_1_1_impl_mediatek_32 \
-    x2034_vendor_lib_hw_android_hardware_bluetooth_audio_2_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_bluetooth_audio_2_1_impl_32 \
     x2034_vendor_lib_hw_android_hardware_boot_1_0_impl_1_2_mtkimpl_32 \
-    x2034_vendor_lib_hw_android_hardware_gatekeeper_1_0_impl_32 \
     x2034_vendor_lib_hw_android_hardware_graphics_allocator_4_0_impl_mediatek_32 \
     x2034_vendor_lib_hw_android_hardware_graphics_mapper_4_0_impl_mediatek_32 \
-    x2034_vendor_lib_hw_android_hardware_renderscript_1_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_soundtrigger_2_3_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_thermal_1_0_impl_32 \
     x2034_vendor_lib_hw_android_hardware_thermal_2_0_impl_32 \
-    x2034_vendor_lib_hw_audio_bluetooth_default_32 \
-    x2034_vendor_lib_hw_audio_policy_stub_32 \
-    x2034_vendor_lib_hw_audio_primary_default_32 \
     x2034_vendor_lib_hw_audio_primary_mediatek_32 \
-    x2034_vendor_lib_hw_audio_r_submix_default_32 \
     x2034_vendor_lib_hw_audio_r_submix_mediatek_32 \
-    x2034_vendor_lib_hw_audio_usb_default_32 \
     x2034_vendor_lib_hw_awinic_audio_effect_64 \
-    x2034_vendor_lib_hw_fingerprint_default_32 \
     x2034_vendor_lib_hw_gps_default_32 \
     x2034_vendor_lib_hw_gralloc_common_32 \
-    x2034_vendor_lib_hw_gralloc_default_32 \
     x2034_vendor_lib_hw_libMcGatekeeper_32 \
     x2034_vendor_lib_hw_libSoftGatekeeper_32 \
-    x2034_vendor_lib_hw_local_time_default_32 \
     x2034_vendor_lib_hw_mtkflp_default_32 \
     x2034_vendor_lib_hw_mtkgeofence_default_32 \
-    x2034_vendor_lib_hw_power_default_32 \
-    x2034_vendor_lib_hw_sensors_dynamic_sensor_hal_32 \
     x2034_vendor_lib_hw_sound_trigger_primary_default_32 \
     x2034_vendor_lib_hw_thermal_hal_32 \
     x2034_vendor_lib_hw_vendor_mediatek_hardware_bluetooth_audio_2_1_impl_32 \
@@ -1245,7 +983,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_hw_vendor_mediatek_hardware_nvram_1_1_impl_32 \
     x2034_vendor_lib_hw_vendor_mediatek_hardware_pq_aidl_impl_32 \
     x2034_vendor_lib_hw_vendor_mediatek_hardware_videotelephony_1_0_impl_32 \
-    x2034_vendor_lib_hw_vibrator_default_32 \
     x2034_vendor_lib_hw_vulkan_mali_32 \
     x2034_vendor_lib_imx752_mipi_raw_IdxMgr_32 \
     x2034_vendor_lib_imx752_mipi_raw_tuning_32 \
@@ -1462,7 +1199,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libaiawb_sun_model_32 \
     x2034_vendor_lib_libaiselector_32 \
     x2034_vendor_lib_libalacdec_mtk_32 \
-    x2034_vendor_lib_libalsautils_32 \
     x2034_vendor_lib_libapmonitor_vendor_32 \
     x2034_vendor_lib_libapu_mdw_32 \
     x2034_vendor_lib_libapu_mdw_batch_32 \
@@ -1476,7 +1212,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libasn1c_mapi_32 \
     x2034_vendor_lib_libasn1c_mdmi_32 \
     x2034_vendor_lib_libaudio_param_parser_vnd_32 \
-    x2034_vendor_lib_libaudioclient_aidl_conversion_32 \
     x2034_vendor_lib_libaudiocompensationfilter_vendor_32 \
     x2034_vendor_lib_libaudiocompensationfilterc_32 \
     x2034_vendor_lib_libaudiocomponentengine_vendor_32 \
@@ -1484,17 +1219,13 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libaudiocustparam_vendor_32 \
     x2034_vendor_lib_libaudiodcrflt_vendor_32 \
     x2034_vendor_lib_libaudiofmtconv_32 \
-    x2034_vendor_lib_libaudiofoundation_32 \
     x2034_vendor_lib_libaudioloudc_32 \
     x2034_vendor_lib_libaudioprimarydevicehalifclient_32 \
     x2034_vendor_lib_libaudiosmartpamtk_32 \
     x2034_vendor_lib_libaudiotoolkit_vendor_32 \
     x2034_vendor_lib_libaurisysdemo_32 \
-    x2034_vendor_lib_libavservices_minijail_32 \
     x2034_vendor_lib_libbessound_hd_mtk_vendor_32 \
     x2034_vendor_lib_libblisrc32_vendor_32 \
-    x2034_vendor_lib_libbluetooth_audio_session_32 \
-    x2034_vendor_lib_libbluetooth_audio_session_aidl_32 \
     x2034_vendor_lib_libbluetooth_audio_session_aidl_mediatek_32 \
     x2034_vendor_lib_libbluetooth_audio_session_mediatek_32 \
     x2034_vendor_lib_libbluetooth_hw_test_32 \
@@ -1517,19 +1248,13 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libccci_util_32 \
     x2034_vendor_lib_libcmdl_32 \
     x2034_vendor_lib_libcmdl_ndk_mtk_vndk_32 \
-    x2034_vendor_lib_libcodec2_hidl_1_0_32 \
-    x2034_vendor_lib_libcodec2_hidl_1_1_32 \
-    x2034_vendor_lib_libcodec2_hidl_1_2_32 \
-    x2034_vendor_lib_libcodec2_hidl_plugin_32 \
     x2034_vendor_lib_libcodec2_mtk_c2store_32 \
     x2034_vendor_lib_libcodec2_mtk_vdec_32 \
     x2034_vendor_lib_libcodec2_mtk_venc_32 \
-    x2034_vendor_lib_libcodec2_soft_common_32 \
     x2034_vendor_lib_libcodec2_soft_mtk_alacdec_32 \
     x2034_vendor_lib_libcodec2_soft_mtk_imaadpcmdec_32 \
     x2034_vendor_lib_libcodec2_soft_mtk_mp3dec_32 \
     x2034_vendor_lib_libcodec2_soft_mtk_msadpcmdec_32 \
-    x2034_vendor_lib_libcodec2_vndk_32 \
     x2034_vendor_lib_libcodec2_vpp_mi_plugin_32 \
     x2034_vendor_lib_libcodec2_vpp_qt_plugin_32 \
     x2034_vendor_lib_libcodec2_vpp_rs_plugin_32 \
@@ -1541,13 +1266,9 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libdlbpreg_32 \
     x2034_vendor_lib_libdmshal_32 \
     x2034_vendor_lib_libdpframework_32 \
-    x2034_vendor_lib_libdrm_32 \
     x2034_vendor_lib_libdynamiclog_32 \
-    x2034_vendor_lib_libeffects_32 \
-    x2034_vendor_lib_libeffectsconfig_32 \
     x2034_vendor_lib_libfgauge_gm30_32 \
     x2034_vendor_lib_libfile_op_32 \
-    x2034_vendor_lib_libflatbuffers_cpp_32 \
     x2034_vendor_lib_libformatter_32 \
     x2034_vendor_lib_libged_32 \
     x2034_vendor_lib_libgpu_aux_32 \
@@ -1565,9 +1286,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libh264enc_sa_ca7_32 \
     x2034_vendor_lib_libhdrvideo_32 \
     x2034_vendor_lib_libhevce_sb_ca7_android_32 \
-    x2034_vendor_lib_libhidltransport_32 \
-    x2034_vendor_lib_libhidparser_32 \
-    x2034_vendor_lib_libhwbinder_32 \
     x2034_vendor_lib_libicd_decoder_32 \
     x2034_vendor_lib_libimgsensorca_32 \
     x2034_vendor_lib_libion_mtk_32 \
@@ -1576,11 +1294,8 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libispcameraca_32 \
     x2034_vendor_lib_libjpeg_alpha_oal_vendor_32 \
     x2034_vendor_lib_libjpeg_alpha_vendor_32 \
-    x2034_vendor_lib_libkeystore_wifi_hidl_32 \
     x2034_vendor_lib_libladder_32 \
     x2034_vendor_lib_liblibarm_mali_config_sysprops_32 \
-    x2034_vendor_lib_libmediautils_vendor_32 \
-    x2034_vendor_lib_libmemunreachable_32 \
     x2034_vendor_lib_libminiui_32 \
     x2034_vendor_lib_libmmagent_32 \
     x2034_vendor_lib_libmml_32 \
@@ -1630,7 +1345,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libmvpu_runtime_pub_32 \
     x2034_vendor_lib_libmvpuop_mtk_cv_32 \
     x2034_vendor_lib_libmvpuop_mtk_nn_32 \
-    x2034_vendor_lib_libnbaio_mono_32 \
     x2034_vendor_lib_libneuralnetworks_sl_driver_mtk_prebuilt_32 \
     x2034_vendor_lib_libneuroeara_32 \
     x2034_vendor_lib_libneuron_adapter_mgvi_32 \
@@ -1644,8 +1358,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libnwk_opt_halwrap_vendor_32 \
     x2034_vendor_lib_libnxp_extamp_intf_32 \
     x2034_vendor_lib_liboemcrypto_32 \
-    x2034_vendor_lib_libopus_32 \
-    x2034_vendor_lib_libpcap_32 \
     x2034_vendor_lib_libperfctl_vendor_32 \
     x2034_vendor_lib_libpixelflinger_32 \
     x2034_vendor_lib_libpkm_32 \
@@ -1661,30 +1373,16 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libpqtuning_32 \
     x2034_vendor_lib_libpqxmlparser_32 \
     x2034_vendor_lib_libpriac4bindingblob_32 \
-    x2034_vendor_lib_libprotobuf_cpp_full_3_9_1_32 \
-    x2034_vendor_lib_libprotobuf_cpp_lite_3_9_1_32 \
     x2034_vendor_lib_librcs_interface_32 \
     x2034_vendor_lib_librcs_volte_core_32 \
-    x2034_vendor_lib_libreference_ril_32 \
     x2034_vendor_lib_librgbwlightsensor_32 \
-    x2034_vendor_lib_libril_32 \
-    x2034_vendor_lib_librilutils_32 \
     x2034_vendor_lib_librpc_32 \
     x2034_vendor_lib_librt_extamp_intf_32 \
-    x2034_vendor_lib_libruy_32 \
     x2034_vendor_lib_libscltm_32 \
-    x2034_vendor_lib_libsensorndkbridge_32 \
-    x2034_vendor_lib_libsfplugin_ccodec_utils_32 \
-    x2034_vendor_lib_libshmemcompat_32 \
-    x2034_vendor_lib_libshmemutil_32 \
     x2034_vendor_lib_libsimlock_32 \
     x2034_vendor_lib_libsimmelock_32 \
     x2034_vendor_lib_libspeech_enh_lib_32 \
     x2034_vendor_lib_libspeechparser_vendor_32 \
-    x2034_vendor_lib_libstagefright_amrnb_common_32 \
-    x2034_vendor_lib_libstagefright_bufferpool_2_0_1_32 \
-    x2034_vendor_lib_libstagefright_enc_common_32 \
-    x2034_vendor_lib_libstagefright_flacdec_32 \
     x2034_vendor_lib_libstagefright_soft_aacdec_32 \
     x2034_vendor_lib_libstagefright_soft_aacenc_32 \
     x2034_vendor_lib_libstagefright_soft_amrdec_32 \
@@ -1706,14 +1404,10 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libstagefright_soft_vorbisdec_32 \
     x2034_vendor_lib_libstagefright_soft_vpxdec_32 \
     x2034_vendor_lib_libstagefright_soft_vpxenc_32 \
-    x2034_vendor_lib_libstagefright_softomx_32 \
-    x2034_vendor_lib_libstagefright_softomx_plugin_32 \
     x2034_vendor_lib_libstorage_otp_32 \
     x2034_vendor_lib_libsysenv_32 \
-    x2034_vendor_lib_libtextclassifier_hash_32 \
     x2034_vendor_lib_libtflite_mtk_32 \
     x2034_vendor_lib_libthha_32 \
-    x2034_vendor_lib_libtinycompress_32 \
     x2034_vendor_lib_libtranslator_mapi_v3_0_32 \
     x2034_vendor_lib_libtranslator_mdmi_v2_8_2_32 \
     x2034_vendor_lib_libtranslator_utils_32 \
@@ -1726,7 +1420,6 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libvcodecdrv_header_stub_32 \
     x2034_vendor_lib_libviagpsrpc_32 \
     x2034_vendor_lib_libvibrator_32 \
-    x2034_vendor_lib_libvorbisidec_32 \
     x2034_vendor_lib_libvow_ap_test_aa_32 \
     x2034_vendor_lib_libvow_ap_test_dd_32 \
     x2034_vendor_lib_libvow_ap_test_ha_32 \
@@ -1743,14 +1436,9 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_libvp9dec_sa_ca7_32 \
     x2034_vendor_lib_libvpu5_32 \
     x2034_vendor_lib_libvpud_vcodec_32 \
-    x2034_vendor_lib_libvpx_32 \
     x2034_vendor_lib_libwapi_32 \
     x2034_vendor_lib_libwifinvramdata_32 \
-    x2034_vendor_lib_libwpa_client_32 \
     x2034_vendor_lib_libwvaidl_32 \
-    x2034_vendor_lib_mediacas_libclearkeycasplugin_32 \
-    x2034_vendor_lib_mediadrm_libdrmclearkeyplugin_32 \
-    x2034_vendor_lib_mediadrm_libmockdrmcryptoplugin_32 \
     x2034_vendor_lib_modules_symlink \
     x2034_vendor_lib_mtk000_mipi_raw_IdxMgr_32 \
     x2034_vendor_lib_mtk000_mipi_raw_tuning_32 \
@@ -1759,21 +1447,11 @@ PRODUCT_PACKAGES += \
     x2034_vendor_lib_ov50c40_mipi_raw_tuning_32 \
     x2034_vendor_lib_s5k3l8_mipi_raw_IdxMgr_32 \
     x2034_vendor_lib_s5k3l8_mipi_raw_tuning_32 \
-    x2034_vendor_lib_shared_file_region_aidl_cpp_32 \
-    x2034_vendor_lib_soundfx_libaudiopreprocessing_32 \
     x2034_vendor_lib_soundfx_libaudiopreprocessing_mtk_32 \
-    x2034_vendor_lib_soundfx_libbundlewrapper_32 \
     x2034_vendor_lib_soundfx_libdlbvol_32 \
-    x2034_vendor_lib_soundfx_libdownmix_32 \
-    x2034_vendor_lib_soundfx_libdynproc_32 \
-    x2034_vendor_lib_soundfx_libeffectproxy_32 \
-    x2034_vendor_lib_soundfx_libhapticgenerator_32 \
-    x2034_vendor_lib_soundfx_libldnhncr_32 \
-    x2034_vendor_lib_soundfx_libreverbwrapper_32 \
     x2034_vendor_lib_soundfx_libspatializer_32 \
     x2034_vendor_lib_soundfx_libswdap_32 \
     x2034_vendor_lib_soundfx_libswgamedap_32 \
-    x2034_vendor_lib_soundfx_libvisualizer_32 \
     x2034_vendor_lib_vendor_dolby_dms_V1_ndk_32 \
     x2034_vendor_lib_vendor_dolby_hardware_dms_2_0_32 \
     x2034_vendor_lib_vendor_mediatek_hardware_apmonitor_2_0_32 \
@@ -3445,331 +3123,3 @@ PRODUCT_PACKAGES += \
     x2034_apk_overlay_WifiResMainlineOverlay_WifiResMainlineOverlay_apk \
     x2034_apk_overlay_WifiResOverlay_WifiResOverlay_apk \
     x2034_apk_priv_app_GpuGameDriver_mt6835_GpuGameDriver_mt6835_apk
-
-# Exclude vendor blobs that duplicate AOSP-built modules
-PRODUCT_PACKAGES := $(filter-out \
-    x2034_vendor_bin_awk_64 \
-    x2034_vendor_bin_boringssl_self_test64_64 \
-    x2034_vendor_bin_dmabuf_dump_64 \
-    x2034_vendor_bin_dumpsys_64 \
-    x2034_vendor_bin_hs20_osu_client_64 \
-    x2034_vendor_bin_hw_android_hardware_biometrics_fingerprint_2_64 \
-    x2034_vendor_bin_hw_android_hardware_boot_1_64 \
-    x2034_vendor_bin_hw_android_hardware_drm_service_64 \
-    x2034_vendor_bin_hw_android_hardware_gatekeeper_1_64 \
-    x2034_vendor_bin_hw_android_hardware_graphics_composer_2_64 \
-    x2034_vendor_bin_hw_android_hardware_graphics_composer_2_64_x \
-    x2034_vendor_bin_hw_android_hardware_graphics_composer_2_64_x_x \
-    x2034_vendor_bin_hw_android_hardware_health_service_64 \
-    x2034_vendor_bin_hw_android_hardware_sensors_service_64 \
-    x2034_vendor_bin_hw_wpa_supplicant_64 \
-    x2034_vendor_bin_logwrapper_64 \
-    x2034_vendor_bin_sh_64 \
-    x2034_vendor_bin_toolbox_64 \
-    x2034_vendor_bin_toybox_vendor_64 \
-    x2034_vendor_bin_vndservice_64 \
-    x2034_vendor_bin_vndservicemanager_64 \
-    x2034_vendor_bin_wpa_cli_64 \
-    x2034_vendor_lib64_android_frameworks_sensorservice_1_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_6_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_1_64 \
-    x2034_vendor_lib64_android_hardware_audio_7_1_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_5_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_6_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_6_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_0_enums_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_1_enums_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_7_1_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_common_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_6_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_6_0_util_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_7_0_64 \
-    x2034_vendor_lib64_android_hardware_audio_effect_7_0_util_64 \
-    x2034_vendor_lib64_android_hardware_biometrics_fingerprint_2_1_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_1_0_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_1_1_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_audio_2_0_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_audio_2_1_64 \
-    x2034_vendor_lib64_android_hardware_bluetooth_audio_impl_64 \
-    x2034_vendor_lib64_android_hardware_boot_1_0_64 \
-    x2034_vendor_lib64_android_hardware_boot_1_1_64 \
-    x2034_vendor_lib64_android_hardware_boot_1_2_64 \
-    x2034_vendor_lib64_android_hardware_camera_common_1_0_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_1_0_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_2_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_3_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_4_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_5_64 \
-    x2034_vendor_lib64_android_hardware_camera_device_3_6_64 \
-    x2034_vendor_lib64_android_hardware_camera_provider_2_4_64 \
-    x2034_vendor_lib64_android_hardware_camera_provider_2_5_64 \
-    x2034_vendor_lib64_android_hardware_camera_provider_2_6_64 \
-    x2034_vendor_lib64_android_hardware_gatekeeper_1_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_1_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_1_1_64 \
-    x2034_vendor_lib64_android_hardware_gnss_2_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_2_1_64 \
-    x2034_vendor_lib64_android_hardware_gnss_measurement_corrections_1_0_64 \
-    x2034_vendor_lib64_android_hardware_gnss_measurement_corrections_1_1_64 \
-    x2034_vendor_lib64_android_hardware_gnss_visibility_control_1_0_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_1_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_1_resources_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_2_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_2_resources_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_3_64 \
-    x2034_vendor_lib64_android_hardware_graphics_composer_2_4_64 \
-    x2034_vendor_lib64_android_hardware_light_2_0_64 \
-    x2034_vendor_lib64_android_hardware_light_V1_ndk_64 \
-    x2034_vendor_lib64_android_hardware_media_c2_1_0_64 \
-    x2034_vendor_lib64_android_hardware_media_c2_1_1_64 \
-    x2034_vendor_lib64_android_hardware_media_c2_1_2_64 \
-    x2034_vendor_lib64_android_hardware_nfc_1_0_64 \
-    x2034_vendor_lib64_android_hardware_nfc_1_1_64 \
-    x2034_vendor_lib64_android_hardware_nfc_1_2_64 \
-    x2034_vendor_lib64_android_hardware_power_1_0_64 \
-    x2034_vendor_lib64_android_hardware_power_1_1_64 \
-    x2034_vendor_lib64_android_hardware_power_1_2_64 \
-    x2034_vendor_lib64_android_hardware_radio_1_0_64 \
-    x2034_vendor_lib64_android_hardware_radio_1_1_64 \
-    x2034_vendor_lib64_android_hardware_radio_1_2_64 \
-    x2034_vendor_lib64_android_hardware_secure_element_1_0_64 \
-    x2034_vendor_lib64_android_hardware_secure_element_1_1_64 \
-    x2034_vendor_lib64_android_hardware_secure_element_1_2_64 \
-    x2034_vendor_lib64_android_hardware_security_keymint_V1_ndk_64 \
-    x2034_vendor_lib64_android_hardware_sensors_1_0_64 \
-    x2034_vendor_lib64_android_hardware_sensors_2_0_64 \
-    x2034_vendor_lib64_android_hardware_sensors_2_0_ScopedWakelock_64 \
-    x2034_vendor_lib64_android_hardware_sensors_2_1_64 \
-    x2034_vendor_lib64_android_hardware_soundtrigger_2_1_64 \
-    x2034_vendor_lib64_android_hardware_soundtrigger_2_2_64 \
-    x2034_vendor_lib64_android_hardware_soundtrigger_2_3_64 \
-    x2034_vendor_lib64_android_hardware_tetheroffload_config_1_0_64 \
-    x2034_vendor_lib64_android_hardware_tetheroffload_control_1_0_64 \
-    x2034_vendor_lib64_android_hardware_tetheroffload_control_1_1_64 \
-    x2034_vendor_lib64_android_hardware_thermal_1_0_64 \
-    x2034_vendor_lib64_android_hardware_thermal_2_0_64 \
-    x2034_vendor_lib64_android_hardware_usb_gadget_1_0_64 \
-    x2034_vendor_lib64_android_hardware_usb_gadget_1_1_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_0_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_1_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_2_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_3_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_4_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_5_64 \
-    x2034_vendor_lib64_android_hardware_wifi_1_6_64 \
-    x2034_vendor_lib64_android_hidl_allocator_1_0_64 \
-    x2034_vendor_lib64_android_media_audio_common_types_V1_cpp_64 \
-    x2034_vendor_lib64_android_system_keystore2_V1_ndk_64 \
-    x2034_vendor_lib64_android_system_wifi_keystore_1_0_64 \
-    x2034_vendor_lib64_audioclient_types_aidl_cpp_64 \
-    x2034_vendor_lib64_framework_permission_aidl_cpp_64 \
-    x2034_vendor_lib64_hw_android_hardware_audio_effect_6_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_audio_effect_7_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_bluetooth_audio_2_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_bluetooth_audio_2_1_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_gatekeeper_1_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_renderscript_1_0_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_soundtrigger_2_3_impl_64 \
-    x2034_vendor_lib64_hw_android_hardware_thermal_1_0_impl_64 \
-    x2034_vendor_lib64_hw_audio_bluetooth_default_64 \
-    x2034_vendor_lib64_hw_audio_policy_stub_64 \
-    x2034_vendor_lib64_hw_audio_primary_default_64 \
-    x2034_vendor_lib64_hw_audio_r_submix_default_64 \
-    x2034_vendor_lib64_hw_audio_usb_default_64 \
-    x2034_vendor_lib64_hw_fingerprint_default_64 \
-    x2034_vendor_lib64_hw_gralloc_default_64 \
-    x2034_vendor_lib64_hw_local_time_default_64 \
-    x2034_vendor_lib64_hw_power_default_64 \
-    x2034_vendor_lib64_hw_sensors_dynamic_sensor_hal_64 \
-    x2034_vendor_lib64_hw_vibrator_default_64 \
-    x2034_vendor_lib64_libalsautils_64 \
-    x2034_vendor_lib64_libaudioclient_aidl_conversion_64 \
-    x2034_vendor_lib64_libaudiofoundation_64 \
-    x2034_vendor_lib64_libavservices_minijail_64 \
-    x2034_vendor_lib64_libbinderdebug_64 \
-    x2034_vendor_lib64_libbluetooth_audio_session_64 \
-    x2034_vendor_lib64_libbluetooth_audio_session_aidl_64 \
-    x2034_vendor_lib64_libchrome_64 \
-    x2034_vendor_lib64_libcodec2_hidl_1_0_64 \
-    x2034_vendor_lib64_libcodec2_hidl_1_1_64 \
-    x2034_vendor_lib64_libcodec2_hidl_1_2_64 \
-    x2034_vendor_lib64_libcodec2_hidl_plugin_64 \
-    x2034_vendor_lib64_libcodec2_soft_common_64 \
-    x2034_vendor_lib64_libcodec2_vndk_64 \
-    x2034_vendor_lib64_libdrm_64 \
-    x2034_vendor_lib64_libeffects_64 \
-    x2034_vendor_lib64_libeffectsconfig_64 \
-    x2034_vendor_lib64_libflatbuffers_cpp_64 \
-    x2034_vendor_lib64_libhidltransport_64 \
-    x2034_vendor_lib64_libhidparser_64 \
-    x2034_vendor_lib64_libhwbinder_64 \
-    x2034_vendor_lib64_libhwc2on1adapter_64 \
-    x2034_vendor_lib64_libhwc2onfbadapter_64 \
-    x2034_vendor_lib64_libkeystore_engine_wifi_hidl_64 \
-    x2034_vendor_lib64_libkeystore_wifi_hidl_64 \
-    x2034_vendor_lib64_libmediautils_vendor_64 \
-    x2034_vendor_lib64_libmemunreachable_64 \
-    x2034_vendor_lib64_libnbaio_mono_64 \
-    x2034_vendor_lib64_libpcap_64 \
-    x2034_vendor_lib64_libprotobuf_cpp_full_3_9_1_64 \
-    x2034_vendor_lib64_libprotobuf_cpp_lite_3_9_1_64 \
-    x2034_vendor_lib64_libreference_ril_64 \
-    x2034_vendor_lib64_libril_64 \
-    x2034_vendor_lib64_librilutils_64 \
-    x2034_vendor_lib64_libruy_64 \
-    x2034_vendor_lib64_libsensorndkbridge_64 \
-    x2034_vendor_lib64_libsfplugin_ccodec_utils_64 \
-    x2034_vendor_lib64_libshmemcompat_64 \
-    x2034_vendor_lib64_libshmemutil_64 \
-    x2034_vendor_lib64_libstagefright_bufferpool_2_0_1_64 \
-    x2034_vendor_lib64_libtextclassifier_hash_64 \
-    x2034_vendor_lib64_libtinycompress_64 \
-    x2034_vendor_lib64_libwifi_hal_64 \
-    x2034_vendor_lib64_libwpa_client_64 \
-    x2034_vendor_lib64_mediacas_libclearkeycasplugin_64 \
-    x2034_vendor_lib64_mediadrm_libdrmclearkeyplugin_64 \
-    x2034_vendor_lib64_mediadrm_libmockdrmcryptoplugin_64 \
-    x2034_vendor_lib64_shared_file_region_aidl_cpp_64 \
-    x2034_vendor_lib64_soundfx_libaudiopreprocessing_64 \
-    x2034_vendor_lib64_soundfx_libbundlewrapper_64 \
-    x2034_vendor_lib64_soundfx_libdownmix_64 \
-    x2034_vendor_lib64_soundfx_libdynproc_64 \
-    x2034_vendor_lib64_soundfx_libeffectproxy_64 \
-    x2034_vendor_lib64_soundfx_libhapticgenerator_64 \
-    x2034_vendor_lib64_soundfx_libldnhncr_64 \
-    x2034_vendor_lib64_soundfx_libreverbwrapper_64 \
-    x2034_vendor_lib64_soundfx_libvisualizer_64 \
-    x2034_vendor_lib_android_frameworks_sensorservice_1_0_32 \
-    x2034_vendor_lib_android_hardware_audio_6_0_32 \
-    x2034_vendor_lib_android_hardware_audio_7_0_32 \
-    x2034_vendor_lib_android_hardware_audio_7_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_7_1_32 \
-    x2034_vendor_lib_android_hardware_audio_7_1_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_5_0_32 \
-    x2034_vendor_lib_android_hardware_audio_common_6_0_32 \
-    x2034_vendor_lib_android_hardware_audio_common_6_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_0_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_0_enums_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_1_enums_32 \
-    x2034_vendor_lib_android_hardware_audio_common_7_1_util_32 \
-    x2034_vendor_lib_android_hardware_audio_common_util_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_6_0_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_6_0_util_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_7_0_32 \
-    x2034_vendor_lib_android_hardware_audio_effect_7_0_util_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_1_0_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_1_1_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_audio_2_0_32 \
-    x2034_vendor_lib_android_hardware_bluetooth_audio_2_1_32 \
-    x2034_vendor_lib_android_hardware_boot_1_0_32 \
-    x2034_vendor_lib_android_hardware_boot_1_1_32 \
-    x2034_vendor_lib_android_hardware_boot_1_2_32 \
-    x2034_vendor_lib_android_hardware_cas_1_0_32 \
-    x2034_vendor_lib_android_hardware_cas_1_1_32 \
-    x2034_vendor_lib_android_hardware_cas_1_2_32 \
-    x2034_vendor_lib_android_hardware_cas_native_1_0_32 \
-    x2034_vendor_lib_android_hardware_gatekeeper_1_0_32 \
-    x2034_vendor_lib_android_hardware_media_c2_1_0_32 \
-    x2034_vendor_lib_android_hardware_media_c2_1_1_32 \
-    x2034_vendor_lib_android_hardware_media_c2_1_2_32 \
-    x2034_vendor_lib_android_hardware_power_1_0_32 \
-    x2034_vendor_lib_android_hardware_radio_1_0_32 \
-    x2034_vendor_lib_android_hardware_radio_1_1_32 \
-    x2034_vendor_lib_android_hardware_sensors_1_0_32 \
-    x2034_vendor_lib_android_hardware_sensors_2_0_32 \
-    x2034_vendor_lib_android_hardware_sensors_2_0_ScopedWakelock_32 \
-    x2034_vendor_lib_android_hardware_sensors_2_1_32 \
-    x2034_vendor_lib_android_hardware_soundtrigger_2_1_32 \
-    x2034_vendor_lib_android_hardware_soundtrigger_2_2_32 \
-    x2034_vendor_lib_android_hardware_soundtrigger_2_3_32 \
-    x2034_vendor_lib_android_hardware_thermal_1_0_32 \
-    x2034_vendor_lib_android_hardware_thermal_2_0_32 \
-    x2034_vendor_lib_android_hidl_allocator_1_0_32 \
-    x2034_vendor_lib_android_media_audio_common_types_V1_cpp_32 \
-    x2034_vendor_lib_android_system_wifi_keystore_1_0_32 \
-    x2034_vendor_lib_audioclient_types_aidl_cpp_32 \
-    x2034_vendor_lib_framework_permission_aidl_cpp_32 \
-    x2034_vendor_lib_hw_android_hardware_audio_effect_6_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_audio_effect_7_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_bluetooth_audio_2_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_bluetooth_audio_2_1_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_gatekeeper_1_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_renderscript_1_0_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_soundtrigger_2_3_impl_32 \
-    x2034_vendor_lib_hw_android_hardware_thermal_1_0_impl_32 \
-    x2034_vendor_lib_hw_audio_bluetooth_default_32 \
-    x2034_vendor_lib_hw_audio_policy_stub_32 \
-    x2034_vendor_lib_hw_audio_primary_default_32 \
-    x2034_vendor_lib_hw_audio_r_submix_default_32 \
-    x2034_vendor_lib_hw_audio_usb_default_32 \
-    x2034_vendor_lib_hw_fingerprint_default_32 \
-    x2034_vendor_lib_hw_gralloc_default_32 \
-    x2034_vendor_lib_hw_local_time_default_32 \
-    x2034_vendor_lib_hw_power_default_32 \
-    x2034_vendor_lib_hw_sensors_dynamic_sensor_hal_32 \
-    x2034_vendor_lib_hw_vibrator_default_32 \
-    x2034_vendor_lib_libalsautils_32 \
-    x2034_vendor_lib_libaudioclient_aidl_conversion_32 \
-    x2034_vendor_lib_libaudiofoundation_32 \
-    x2034_vendor_lib_libavservices_minijail_32 \
-    x2034_vendor_lib_libbluetooth_audio_session_32 \
-    x2034_vendor_lib_libbluetooth_audio_session_aidl_32 \
-    x2034_vendor_lib_libcodec2_hidl_1_0_32 \
-    x2034_vendor_lib_libcodec2_hidl_1_1_32 \
-    x2034_vendor_lib_libcodec2_hidl_1_2_32 \
-    x2034_vendor_lib_libcodec2_hidl_plugin_32 \
-    x2034_vendor_lib_libcodec2_soft_common_32 \
-    x2034_vendor_lib_libcodec2_vndk_32 \
-    x2034_vendor_lib_libdrm_32 \
-    x2034_vendor_lib_libeffects_32 \
-    x2034_vendor_lib_libeffectsconfig_32 \
-    x2034_vendor_lib_libflatbuffers_cpp_32 \
-    x2034_vendor_lib_libhidltransport_32 \
-    x2034_vendor_lib_libhidparser_32 \
-    x2034_vendor_lib_libhwbinder_32 \
-    x2034_vendor_lib_libkeystore_wifi_hidl_32 \
-    x2034_vendor_lib_libmediautils_vendor_32 \
-    x2034_vendor_lib_libmemunreachable_32 \
-    x2034_vendor_lib_libnbaio_mono_32 \
-    x2034_vendor_lib_libopus_32 \
-    x2034_vendor_lib_libpcap_32 \
-    x2034_vendor_lib_libprotobuf_cpp_full_3_9_1_32 \
-    x2034_vendor_lib_libprotobuf_cpp_lite_3_9_1_32 \
-    x2034_vendor_lib_libreference_ril_32 \
-    x2034_vendor_lib_libril_32 \
-    x2034_vendor_lib_librilutils_32 \
-    x2034_vendor_lib_libruy_32 \
-    x2034_vendor_lib_libsensorndkbridge_32 \
-    x2034_vendor_lib_libsfplugin_ccodec_utils_32 \
-    x2034_vendor_lib_libshmemcompat_32 \
-    x2034_vendor_lib_libshmemutil_32 \
-    x2034_vendor_lib_libstagefright_amrnb_common_32 \
-    x2034_vendor_lib_libstagefright_bufferpool_2_0_1_32 \
-    x2034_vendor_lib_libstagefright_enc_common_32 \
-    x2034_vendor_lib_libstagefright_flacdec_32 \
-    x2034_vendor_lib_libstagefright_softomx_32 \
-    x2034_vendor_lib_libstagefright_softomx_plugin_32 \
-    x2034_vendor_lib_libtextclassifier_hash_32 \
-    x2034_vendor_lib_libtinycompress_32 \
-    x2034_vendor_lib_libvorbisidec_32 \
-    x2034_vendor_lib_libvpx_32 \
-    x2034_vendor_lib_libwpa_client_32 \
-    x2034_vendor_lib_mediacas_libclearkeycasplugin_32 \
-    x2034_vendor_lib_mediadrm_libdrmclearkeyplugin_32 \
-    x2034_vendor_lib_mediadrm_libmockdrmcryptoplugin_32 \
-    x2034_vendor_lib_shared_file_region_aidl_cpp_32 \
-    x2034_vendor_lib_soundfx_libaudiopreprocessing_32 \
-    x2034_vendor_lib_soundfx_libbundlewrapper_32 \
-    x2034_vendor_lib_soundfx_libdownmix_32 \
-    x2034_vendor_lib_soundfx_libdynproc_32 \
-    x2034_vendor_lib_soundfx_libeffectproxy_32 \
-    x2034_vendor_lib_soundfx_libhapticgenerator_32 \
-    x2034_vendor_lib_soundfx_libldnhncr_32 \
-    x2034_vendor_lib_soundfx_libreverbwrapper_32 \
-    x2034_vendor_lib_soundfx_libvisualizer_32, \
-    $(PRODUCT_PACKAGES))
