@@ -11,7 +11,7 @@ LineageOS 23.2 GSI; `/vendor` and `/vendor_dlkm` were the stock partitions.
 - `Android.bp` — 1,825 Soong modules (ELF libs/bins/scripts)
 - `Android.mk` — creates `/vendor/lib/modules -> /vendor_dlkm/lib/modules`
 - `X2034-vendor.mk` — `PRODUCT_PACKAGES` + 1,675 `PRODUCT_COPY_FILES`
-- `vendor_properties.mk` — 594 props imported from stock `/vendor/build.prop`
+- `vendor_properties.mk` — ~600 props imported from stock `/vendor/build.prop`
 - `proprietary-files.txt` — human-readable extraction manifest
 - `BoardConfigVendor.mk`
 
@@ -40,3 +40,19 @@ against the device with SHA-256. To refresh the blobs, use
   platform.
 - `/vendor/lib/modules -> /vendor_dlkm/lib/modules` and
   `/vendor/etc/mdota` are created at install time by `Android.mk`.
+- The stock VINTF metadata is shipped from this tree.  `manifest.xml` is
+  copied via `X2034-vendor.mk`; `compatibility_matrix.xml` is declared as
+  `DEVICE_MATRIX_FILE` in the device `BoardConfig.mk` (a `PRODUCT_COPY_FILES`
+  entry collides with the platform's `vendor_compatibility_matrix.xml`
+  module).  The matrix is required, because the platform otherwise installs its
+  own `device_compatibility_matrix.default.xml`, which drops the framework HALs
+  the MTK vendor image requires (`android.frameworks.sensorservice`,
+  `android.hidl.allocator/memory/token`, `android.system.wifi.keystore`,
+  `vendor.mediatek.framework.mtksf_ext`) and the `<vendor-ndk>33</vendor-ndk>`
+  entry.  All of those are still provided by the Android 16 framework.
+- `ro.board.api_level` is pinned to `33` in `vendor_properties.mk` to match
+  `ro.board.first_api_level=33` and the Android 13 vendor blobs.  The build
+  normally emits `ro.board.api_level?=202504`; besides misdescribing the
+  vendor API surface, that value disables SurfaceFlinger's legacy-gralloc
+  workaround (`Layer.cpp` checks `ro.board.api_level < 34`).  The generated
+  prop is removed by `post_process_props.py` once the explicit value is set.

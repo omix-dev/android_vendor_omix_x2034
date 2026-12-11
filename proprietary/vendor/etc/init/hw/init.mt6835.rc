@@ -1225,23 +1225,18 @@ service osi /system/bin/osi
 # ---------------------------------------------------------------------------
 # X2034 bring-up debugging.
 #
-# The stock `adbd` service is `updatable`, so init defers it until all APEX
-# packages report ready.  During bring-up /data comes up read-only, apexd never
-# finishes and the stock adbd never runs, leaving no way to attach.  This service
-# uses the same binary/domain but is NOT `updatable`, so it starts as soon as we
-# flip the USB config to "adb".
+# Android 16 ships `adbd` in the com.android.adbd APEX; `/system/bin/adbd` does
+# not exist.  The service in that APEX is `disabled`/`override` and is normally
+# only defined after apexd activates the APEX, i.e. after /data.  The kernel
+# cmdline therefore sets `androidboot.apex.early_adbd=true`, which makes
+# apexd-bootstrap mount com.android.adbd during early-init; the standard `adbd`
+# service (correct binary path and /dev/socket/adbd) is then already defined by
+# `on post-fs`, so the triggers below can start it before /data is usable.
 #
-# These definitions deliberately live in this *hardware* rc file: it is imported
-# directly by the system init.rc (`import /vendor/etc/init/hw/init.${ro.hardware}.rc`)
-# and is therefore guaranteed to be parsed, unlike extra /vendor/etc/init/*.rc.
+# Do not exec /system/bin/adbd and do not define a second service without the
+# `adbd` socket: the binary is only in the APEX, and a service started without
+# the socket cannot bind its control socket.
 # ---------------------------------------------------------------------------
-service x2034_adbd /system/bin/adbd
-    class core
-    seclabel u:r:adbd:s0
-    user root
-    group root
-    disabled
-
 service x2034_diag /system/bin/sh /vendor/bin/x2034_diag.sh
     class core
     user root
@@ -1284,7 +1279,7 @@ on post-fs
     setprop sys.usb.controller "11201000.usb0"
     setprop vendor.usb.controller "11201000.usb0"
     setprop sys.usb.config adb
-    start x2034_adbd
+    start adbd
     exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_postfs_end
 
 on post-fs-data
@@ -1294,9 +1289,9 @@ on post-fs-data
 on boot
     exec -- /system/bin/sh /vendor/bin/x2034_mark.sh X2034_STAGE_boot
     write /metadata/x2034_rc_loaded.txt "X2034 boot ran\n"
-    start x2034_adbd
+    start adbd
 
 on property:sys.usb.config=adb
-    start x2034_adbd
+    start adbd
 
 

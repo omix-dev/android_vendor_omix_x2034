@@ -13,6 +13,16 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.hardware.gralloc=common \
     ro.hardware.hwcomposer=mtk_common \
     ro.hardware.gatekeeper=trustonic
+# The vendor images are Android 13 (API 33), so the vendor API surface is 33,
+# not the platform default written by the build (gen_build_prop emits
+# ro.board.api_level?=<release board API level>, 202504 on this branch).
+# init derives ro.vendor.api_level from
+#   min(AVendorSupport(ro.product.first_api_level), ro.board.api_level)
+# so the default only happens to be masked while ro.product.first_api_level is
+# 33; it also feeds framework checks on the *vendor* level, e.g. SurfaceFlinger
+# only remaps buffers for the old MTK gralloc when ro.board.api_level < 34.
+# Pin it to the GRF first_api_level.
+# NOTE: do not put comment lines inside a backslash-continued property block.
 # Dalvik values shipped by the stock vendor image.
 PRODUCT_VENDOR_PROPERTIES += \
     dalvik.vm.heapgrowthlimit=256m \
@@ -199,6 +209,7 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.dolby.dax.version=DAX3_3.13.0.9_r1 \
     ro.vendor.mgvi_name=mgvi_64_armv82 \
     ro.board.first_api_level=33 \
+    ro.board.api_level=33 \
     ro.vendor.rc=/vendor/etc/init/hw/ \
     ro.oem_unlock_supported=1 \
     ro.surface_flinger.protected_contents=true \
